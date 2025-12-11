@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Informasi Geografis Desa Wonorejo</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Top Navbar -->
+    <nav class="top-navbar">
+        <div class="brand">
+            <i class="fas fa-map-marked-alt"></i>
+            <span>SIG WONOREJO</span>
+        </div>
+        <div class="nav-links">
+            <a href="#home" class="nav-link">Beranda</a>
+            <a href="#about" class="nav-link">Tentang</a>
+            <a href="#map-section" class="nav-link">Peta</a>
+            <a href="#contact" class="nav-link">Kontak</a>
+        </div>
+    </nav>
+
+    <!-- 1. HOME SECTION -->
+    <section id="home">
+        <div class="hero">
+            <div class="hero-content">
+                <h1>Sistem Informasi Geografis<br>Desa Wonorejo</h1>
+                <p>Kecamatan Jepara, Kabupaten Jepara</p>
+                <a href="#map-section" class="btn-cta">Jelajahi Peta</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION (New) -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row about-row">
+                <div class="col-text">
+                    <h2 class="section-title">Tentang Desa Wonorejo</h2>
+                    <p class="section-desc">
+                        SIG Desa Wonorejo adalah platform yang menampilkan peta interaktif dan data potensi desa.
+                        Dirancang untuk membantu perencanaan, pelaporan, dan transparansi informasi spasial bagi
+                        masyarakat.
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> Pemetaan Infrastruktur & Fasilitas</li>
+                        <li><i class="fas fa-check-circle"></i> Data Penggunaan Lahan</li>
+                        <li><i class="fas fa-check-circle"></i> Informasi Potensi Desa</li>
+                    </ul>
+                </div>
+                <div class="col-image">
+                    <img src="images/agriculture.jpg" alt="Drone View Desa Wonorejo" class="img-fluid rounded-shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. MAP SECTION -->
+    <section id="map-section" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-4">Peta Desa</h2>
+
+            <div class="map-layout-grid">
+                <!-- Map Area -->
+                <div class="map-container-card">
+                    <div id="map"></div>
+                </div>
+
+                <!-- Right Sidebar (Legend/Details) -->
+                <div class="map-sidebar-card">
+
+                    <!-- Tabs -->
+                    <div class="sidebar-tabs">
+                        <button class="tab-btn active" onclick="switchTab('layer-view')">Layer</button>
+                        <button class="tab-btn" onclick="switchTab('info-view')">Info</button>
+                    </div>
+
+                    <div class="sidebar-content">
+                        <!-- Layer Control -->
+                        <div id="layer-view" class="tab-content active">
+                            <h4><i class="fas fa-layer-group"></i> Legenda & Layer</h4>
+                            <div class="layer-list">
+                                <div class="layer-item">
+                                    <label class="switch">
+                                        <input type="checkbox" id="layer-boundary" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                    <span>Batas Desa (Orange)</span>
+                                </div>
+                                <div class="layer-item">
+                                    <label class="switch">
+                                        <input type="checkbox" id="layer-infrastructure" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                    <span>Jalan & Sungai</span>
+                                </div>
+                                <div class="layer-item">
+                                    <label class="switch">
+                                        <input type="checkbox" id="layer-poi" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                    <span>Fasilitas (Marker)</span>
+                                </div>
+                                <div class="layer-item">
+                                    <label class="switch">
+                                        <input type="checkbox" id="layer-land-combined" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                    <span>Lahan Kosong & Terpakai</span>
+                                </div>
+                            </div>
+
+                            <div class="legend-box mt-3">
+                                <small><b>Keterangan Warna:</b></small>
+                                <div class="legend-item"><span class="dot" style="background:#3388ff"></span> Jalan
+                                </div>
+                                <div class="legend-item"><span class="dot" style="background:#e91e63"></span> Lahan
+                                    Penduduk
+                                </div>
+                                <div class="legend-item"><span class="dot" style="background:#9c27b0"></span> Lahan
+                                    Kosong
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Info/Stats -->
+                        <div id="info-view" class="tab-content" style="display: none;">
+                            <div id="feature-info-container" class="alert alert-info"
+                                style="font-size: 0.9rem; background-color: #e3f2fd; border-left: 4px solid #2196f3; padding: 10px;">
+                                <i class="fas fa-info-circle"></i> Klik objek pada peta untuk melihat detail
+                                informasinya disini.
+                            </div>
+
+                            <hr>
+                            <h4>Statistik Wilayah</h4>
+                            <div class="info-card">
+                                <strong>Total Fasilitas</strong>
+                                <span id="stat-facilities">0</span>
+                            </div>
+                            <div class="info-card">
+                                <strong>Panjang Jalan</strong>
+                                <span id="stat-roads">0 km</span>
+                            </div>
+                            <div class="info-card">
+                                <strong>Luas Lahan</strong>
+                                <span id="stat-land">0 ha</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. CONTACT SECTION -->
+    <section id="contact" class="section-padding">
+        <div class="container text-center">
+            <h2 class="section-title">Kontak Kami</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>Jl. Raya Wonorejo No. 123, Jepara</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <p>(0291) 123456</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <p>admin@desa-wonorejo.id</p>
+                </div>
+            </div>
+            <div class="footer-creds mt-5 text-muted">
+                <small>&copy; 2024 Pemerintah Desa Wonorejo.</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- Libraries -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script src="data_loader.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,89 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "nama": "Kantor Desa Wonorejo",
+                "kategori": "Pemerintahan"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.695,
+                    -6.570
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "nama": "SDN Wonorejo 01",
+                "kategori": "Pendidikan"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.692,
+                    -6.568
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "nama": "Masjid Al-Ikhlas",
+                "kategori": "Ibadah"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.698,
+                    -6.572
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "nama": "Posyandu Mawar",
+                "kategori": "Kesehatan"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.691,
+                    -6.573
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "nama": "Pasar Desa",
+                "kategori": "Ekonomi"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.699,
+                    -6.566
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "nama": "Lapangan Sepak Bola",
+                "kategori": "Olahraga"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.695,
+                    -6.573
+                ]
+            }
+        }
+    ]
+}
