@@ -1,0 +1,17 @@
+{
+"type": "FeatureCollection",
+"name": "data_wonorejo",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Nama": "Mushola Al Amin", "Kategori": "Tempat Ibadah", "X": 110.689966243551, "Y": -6.5710092721726996 }, "geometry": { "type": "Point", "coordinates": [ 110.689966243550998, -6.5710092721727 ] } },
+{ "type": "Feature", "properties": { "Nama": "Mushola Darussalam", "Kategori": "Tempat Ibadah", "X": 110.68743622106483, "Y": -6.5702061520765911 }, "geometry": { "type": "Point", "coordinates": [ 110.687436221064829, -6.570206152076591 ] } },
+{ "type": "Feature", "properties": { "Nama": "Mushola Darul Iman", "Kategori": "Tempat Ibadah", "X": 110.68990648365364, "Y": -6.5692882209518597 }, "geometry": { "type": "Point", "coordinates": [ 110.689906483653644, -6.56928822095186 ] } },
+{ "type": "Feature", "properties": { "Nama": "Mushola Al Falah", "Kategori": "Tempat Ibadah", "X": 110.69455016729154, "Y": -6.5695870945486412 }, "geometry": { "type": "Point", "coordinates": [ 110.694550167291538, -6.569587094548641 ] } },
+{ "type": "Feature", "properties": { "Nama": "Mushola Nurul Jannah", "Kategori": "Tempat Ibadah", "X": 110.69275960997469, "Y": -6.5714332955119801 }, "geometry": { "type": "Point", "coordinates": [ 110.692759609974686, -6.57143329551198 ] } },
+{ "type": "Feature", "properties": { "Nama": "Masjid Baitul Muttaqin", "Kategori": "Tempat Ibadah", "X": 110.69822051634948, "Y": -6.5699704279071778 }, "geometry": { "type": "Point", "coordinates": [ 110.69822051634948, -6.569970427907178 ] } },
+{ "type": "Feature", "properties": { "Nama": "SD Negeri 1 Wonorejo", "Kategori": "Sekolah", "X": 110.69684412327344, "Y": -6.570129104001742 }, "geometry": { "type": "Point", "coordinates": [ 110.696844123273436, -6.570129104001742 ] } },
+{ "type": "Feature", "properties": { "Nama": "Madrasah Diniyah Miftahul Huda", "Kategori": "Sekolah", "X": 110.69833100737915, "Y": -6.5702173943409399 }, "geometry": { "type": "Point", "coordinates": [ 110.698331007379153, -6.57021739434094 ] } },
+{ "type": "Feature", "properties": { "Nama": "TPQ Al-Amin", "Kategori": "Sekolah", "X": 110.68990441910132, "Y": -6.5709521961733142 }, "geometry": { "type": "Point", "coordinates": [ 110.689904419101325, -6.570952196173314 ] } },
+{ "type": "Feature", "properties": { "Nama": "Klinik Kondang Sehat", "Kategori": "Kesehatan", "X": 110.6872302719145, "Y": -6.5699316814384305 }, "geometry": { "type": "Point", "coordinates": [ 110.687230271914501, -6.569931681438431 ] } }
+]
+}

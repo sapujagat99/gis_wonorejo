@@ -1,0 +1,39 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Desa Wonorejo",
+                "luas": "120 ha"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            110.690,
+                            -6.565
+                        ],
+                        [
+                            110.700,
+                            -6.565
+                        ],
+                        [
+                            110.700,
+                            -6.575
+                        ],
+                        [
+                            110.690,
+                            -6.575
+                        ],
+                        [
+                            110.690,
+                            -6.565
+                        ]
+                    ]
+                ]
+            }
+        }
+    ]
+}

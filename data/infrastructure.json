@@ -1,0 +1,55 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "nama": "Jalan Utama",
+                "jenis": "Jalan Raya",
+                "panjang": "2 km"
+            },
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        110.690,
+                        -6.570
+                    ],
+                    [
+                        110.695,
+                        -6.570
+                    ],
+                    [
+                        110.700,
+                        -6.570
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "nama": "Sungai Desa",
+                "jenis": "Sungai",
+                "panjang": "1.5 km"
+            },
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        110.692,
+                        -6.565
+                    ],
+                    [
+                        110.693,
+                        -6.570
+                    ],
+                    [
+                        110.694,
+                        -6.575
+                    ]
+                ]
+            }
+        }
+    ]
+}

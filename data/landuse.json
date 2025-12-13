@@ -1,0 +1,73 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "jenis": "Sawah",
+                "luas": "50 ha"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            110.690,
+                            -6.565
+                        ],
+                        [
+                            110.695,
+                            -6.565
+                        ],
+                        [
+                            110.695,
+                            -6.569
+                        ],
+                        [
+                            110.690,
+                            -6.569
+                        ],
+                        [
+                            110.690,
+                            -6.565
+                        ]
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "jenis": "Permukiman",
+                "luas": "30 ha"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            110.695,
+                            -6.569
+                        ],
+                        [
+                            110.700,
+                            -6.569
+                        ],
+                        [
+                            110.700,
+                            -6.575
+                        ],
+                        [
+                            110.695,
+                            -6.575
+                        ],
+                        [
+                            110.695,
+                            -6.569
+                        ]
+                    ]
+                ]
+            }
+        }
+    ]
+}
